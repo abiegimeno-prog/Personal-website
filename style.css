@@ -14,7 +14,7 @@ body{
   box-shadow: 0 10px 15px rgb(79, 212, 214);
   border-radius: 20px;
   border-style: ridge;
-  background: url(myPthoyo.html/Nature.jpg);
+  background: url(Nature.jpg);
     
 }
 .personal h2{
@@ -46,7 +46,7 @@ body{
 }
 
 .habits{
-  background: url(myPthoyo.html/Nature.jpg);
+  background: url(Nature.jpg);
 }
 .habits{
   margin: 30px 20px 20px 30px;
@@ -83,7 +83,7 @@ body{
   box-shadow: 0 10px 15px rgb(79, 212, 214);
   border-radius: 15px;
   border-style: ridge;
-  background: url(myPthoyo.html/Nature.jpg);
+  background: url(Nature.jpg);
 }
 
 
@@ -104,7 +104,7 @@ body div .contact-container {
   box-shadow: 0 10px 15px rgb(79, 212, 214);
   border-radius: 15px;
   border-style: ridge;
-  background: url(myPthoyo.html/Nature.jpg);
+  background: url(Nature.jpg);
 }
 h2 {
   color: #2d3436;
