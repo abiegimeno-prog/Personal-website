@@ -1,0 +1,161 @@
+.lol{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 20px;
+}
+body{
+    background-color: rgb(241, 233, 223);
+}
+.personal{
+  margin: 30px 20px 20px 30px;
+  padding: 50px 30px 30px 50px;
+  text-align: center;
+  font-size: larger;
+  box-shadow: 0 10px 15px rgb(79, 212, 214);
+  border-radius: 20px;
+  border-style: ridge;
+  background: url(myPthoyo.html/Nature.jpg);
+    
+}
+.personal h2{
+    text-align: center;
+}
+
+.mylogo{
+  margin-left: 425px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.mylogo{
+  position: center;
+  width: 200px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+.mylogo :before{
+  content: '';
+  position: absolute;
+  inset: -4px;
+  z-index: -1;
+  border-radius: 50%;
+}
+
+.habits{
+  background: url(myPthoyo.html/Nature.jpg);
+}
+.habits{
+  margin: 30px 20px 20px 30px;
+  padding: 50px 30px 30px 50px;
+  text-align: center;
+  font-size: larger;
+  box-shadow: 0 10px 15px rgb(79, 212, 214);
+  border-radius: 15px;
+  border-style: ridge;
+}
+.box-image{
+  width: 70%;
+  height: 350px;
+  margin: 50px 200px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.box-image img{
+  width: 10%;
+  height: 100%;
+  object-fit: cover;
+  border: 1px solid white;
+  transition: all ease-in-out 0.5s;
+}
+.box-image img:hover{
+  width: 40%;
+}
+
+.about{
+  text-align: center;
+  margin: 30px 20px 20px 30px;
+  font-size: larger;
+  box-shadow: 0 10px 15px rgb(79, 212, 214);
+  border-radius: 15px;
+  border-style: ridge;
+  background: url(myPthoyo.html/Nature.jpg);
+}
+
+
+body div .contact-container {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #74b9ff, #a29bfe);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+.contact-container {
+  margin: 30px 20px 20px 30px;
+  padding: 50px 30px 30px 50px;
+  text-align: center;
+  font-size: larger;
+  box-shadow: 0 10px 15px rgb(79, 212, 214);
+  border-radius: 15px;
+  border-style: ridge;
+  background: url(myPthoyo.html/Nature.jpg);
+}
+h2 {
+  color: #2d3436;
+  margin-bottom: 20px;
+}
+.icons {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  flex-wrap: wrap;
+}
+.icon-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 28px;
+  color: #2d3436;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+.icon:hover {
+  transform: scale(1.1);
+  background: #74b9ff;
+  color: white;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+.facebook {
+  background: #1877f2;
+  color: white;
+}
+.facebook:hover {
+  background: #0b5ed7;
+}
+label {
+  font-size: 14px;
+  margin-top: 10px;
+  color: #2d3436;
+  font-weight: bold;
+}
+
+.footer{
+  text-align: center;
+  color: #1e88e5;
+  font-weight: bold;
+  border-bottom: 2px solid black;
+}
